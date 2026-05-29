@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.DS_Store
+
+# conda/env
+*.egg-info/
+
+# logs/checkpoints
+logs/
+wandb/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# data
+data/
+datasets/
